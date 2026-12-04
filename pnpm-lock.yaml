@@ -165,8 +165,8 @@ importers:
         specifier: ^1.64.1
         version: 1.64.1
       '@rtorcato/shared-docs':
-        specifier: ^1.20.0
-        version: 1.20.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^1.21.0
+        version: 1.21.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/node':
         specifier: ^26.6.6
         version: 26.6.6
@@ -254,7 +254,7 @@ importers:
         version: 19.3.0
       next:
         specifier: ^16.4.3
-        version: 16.4.3(@babel/core@7.29.7)(@playwright/test@1.64.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 16.4.3(@playwright/test@1.64.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       publint:
         specifier: ^0.3.25
         version: 0.3.25
@@ -4067,8 +4067,8 @@ packages:
       vitest:
         optional: true
 
-  '@rtorcato/shared-docs@1.20.0':
-    resolution: {integrity: sha512-4deL2m3I1oFe4Zpud7iC2K4AHQOjxU4nPceXFM6y3OJLVw+P/aDWz1qoHgUqNDLqtim7F8QKKmG0rrGt7PGRkQ==}
+  '@rtorcato/shared-docs@1.21.0':
+    resolution: {integrity: sha512-oFX2T05PT6EX96oV77q8OvhENbBR21hFmRfPASaiShxttyU/h4BBZCvMft1j43RBG1/N0fKOqlppR1YWWsvmiA==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -15092,7 +15092,7 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@rtorcato/shared-docs@1.20.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rtorcato/shared-docs@1.21.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     optionalDependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -15188,7 +15188,7 @@ snapshots:
       read-pkg: 10.1.0
       registry-auth-token: 5.1.1
       semantic-release: 25.0.5(typescript@5.9.3)
-      semver: 7.8.5
+      semver: 7.8.6
       tempy: 3.2.0
     optional: true
 
@@ -15779,7 +15779,7 @@ snapshots:
       '@typescript-eslint/visitor-keys': 8.72.1
       debug: 4.4.3
       minimatch: 10.2.6
-      semver: 7.8.5
+      semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@5.9.3)
       typescript: 5.9.3
@@ -16689,7 +16689,7 @@ snapshots:
       conventional-commits-filter: 5.0.0
       handlebars: 4.7.10
       meow: 13.2.0
-      semver: 7.8.5
+      semver: 7.8.6
     optional: true
 
   conventional-commits-filter@5.0.0:
@@ -19675,7 +19675,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  next@16.4.3(@babel/core@7.29.7)(@playwright/test@1.64.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  next@16.4.3(@playwright/test@1.64.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@next/env': 16.4.3
       '@swc/helpers': 0.5.23
@@ -19755,14 +19755,14 @@ snapshots:
   normalize-package-data@6.0.2:
     dependencies:
       hosted-git-info: 7.0.2
-      semver: 7.8.5
+      semver: 7.8.6
       validate-npm-package-license: 3.0.4
     optional: true
 
   normalize-package-data@8.0.0:
     dependencies:
       hosted-git-info: 9.0.3
-      semver: 7.8.5
+      semver: 7.8.6
       validate-npm-package-license: 3.0.4
     optional: true
 
@@ -21263,7 +21263,7 @@ snapshots:
       p-reduce: 3.0.0
       read-package-up: 12.0.0
       resolve-from: 5.0.0
-      semver: 7.8.5
+      semver: 7.8.6
       signale: 1.4.0
       yargs: 18.2.0
     transitivePeerDependencies:
@@ -21283,8 +21283,7 @@ snapshots:
 
   semver@7.8.5: {}
 
-  semver@7.8.6:
-    optional: true
+  semver@7.8.6: {}
 
   send@0.19.2:
     dependencies:

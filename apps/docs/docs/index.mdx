@@ -1,0 +1,52 @@
+---
+title: supabase-common
+description: Shared, tree-shakeable TypeScript helpers for Supabase.
+sidebar_position: 0
+---
+
+import SitePills from '@site/src/components/SitePills'
+import FeatureGrid, { FeatureCard } from '@rtorcato/shared-docs/components/FeatureGrid'
+import NextSteps from '@rtorcato/shared-docs/components/NextSteps'
+
+# supabase-common
+
+Small, focused helpers for working with Supabase and PostgREST results.
+
+<SitePills />
+
+<FeatureGrid>
+  <FeatureCard icon="package" title="Dependency-free core">
+    The root helpers operate on the plain `{ data, error }` shape every Supabase call returns, so they work with any `@supabase/supabase-js` version without importing it.
+  </FeatureCard>
+  <FeatureCard icon="plug" title="Optional /client subpath">
+    Framework-agnostic client factories behind `@supabase/ssr` / `@supabase/supabase-js` peer deps. No Next.js dependency: SSR callers pass their own cookie adapter.
+  </FeatureCard>
+  <FeatureCard icon="layers" title="ESM and CommonJS, tree-shakeable">
+    `sideEffects: false`, fully typed, targets Node.js ≥22.
+  </FeatureCard>
+  <FeatureCard icon="zap" title="Just the ergonomics">
+    Stop writing `if (error) throw error` on every call.
+  </FeatureCard>
+</FeatureGrid>
+
+:::info Early days
+The public API is still small and may change before `1.0`. See the
+[milestones](https://github.com/rtorcato/supabase-common/milestones) for what's
+planned.
+:::
+
+## Quick example
+
+```ts title="query.ts"
+import { unwrap } from '@rtorcato/supabase-common'
+
+// Throws SupabaseError on error, returns the row otherwise.
+const user = unwrap(await supabase.from('users').select().eq('id', id).single())
+```
+
+<NextSteps
+  items={[
+    { to: '/docs/guides/installation', title: 'Install it', description: 'Add the package and pick your entry point.', icon: 'terminal' },
+    { to: '/docs/guides/usage', title: 'Usage guide', description: 'unwrap, unwrapMaybe and SupabaseError in practice.', icon: 'book' },
+  ]}
+/>
