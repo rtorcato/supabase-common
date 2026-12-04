@@ -1,13 +1,14 @@
 /**
  * supabase-common — Docusaurus theme.
  *
- * Accent is Supabase's signature emerald green (#3ECF8E), deepened for
- * contrast on white in light mode and left at full brightness on the dark
- * navy surfaces in dark mode.
+ * Shared tokens and component styling come from shared-docs (_jt-tokens.css,
+ * theme.css). This file only sets the site's own accent: Supabase's signature
+ * emerald green (#3ECF8E), deepened for contrast on white in light mode and left
+ * at full brightness on the dark surfaces in dark mode.
  */
 
-/* ---------- Fonts ---------- */
-@import url("https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap");
+@import "./_jt-tokens.css";
+@import "./theme.css";
 
 /* ---------- Light (default) ---------- */
 :root {
@@ -18,20 +19,19 @@
 	--ifm-color-primary-light: #168654;
 	--ifm-color-primary-lighter: #178c57;
 	--ifm-color-primary-lightest: #1a9f63;
-
-	--ifm-font-family-base: "Geist", system-ui, -apple-system, sans-serif;
-	--ifm-font-family-monospace: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
-	--ifm-heading-font-weight: 800;
-	--ifm-code-font-size: 92%;
+	--jt-accent: #147a4c;
 
 	--ifm-background-color: #ffffff;
 	--ifm-background-surface-color: #ffffff;
-	--ifm-navbar-background-color: rgba(255, 255, 255, 0.8);
 	--ifm-heading-color: #0b1120;
 	--ifm-font-color-base: #35404f;
 	--ifm-link-color: #147a4c;
 	--ifm-toc-border-color: rgba(12, 20, 18, 0.1);
 	--ifm-code-background: #f2f8f5;
+	--jt-code-bg: #f2f8f5;
+	--jt-surface2: #f2f8f5;
+	--jt-heading: #0b1120;
+	--jt-text: #35404f;
 	--docusaurus-highlighted-code-line-bg: rgba(20, 122, 76, 0.12);
 }
 
@@ -44,16 +44,25 @@ html[data-theme="dark"] {
 	--ifm-color-primary-light: #57d69d;
 	--ifm-color-primary-lighter: #64daa5;
 	--ifm-color-primary-lightest: #8be6bd;
+	--jt-accent: #3ecf8e;
 
 	--ifm-background-color: #0a0f14;
 	--ifm-background-surface-color: #111a1f;
 	--ifm-navbar-background-color: #0a0f14;
-	--ifm-heading-color: #ffffff;
 	--ifm-font-color-base: #dfe7e3;
 	--ifm-link-color: #3ecf8e;
 	--ifm-toc-border-color: rgba(255, 255, 255, 0.08);
 	--ifm-code-background: #0d151a;
+	--jt-on-accent: #0a0f14;
+	--jt-bg: #0a0f14;
+	--jt-bg2: #0c1217;
+	--jt-surface: #111a1f;
+	--jt-surface2: #0d151a;
+	--jt-code-bg: #0d151a;
 	--docusaurus-highlighted-code-line-bg: rgba(62, 207, 142, 0.15);
+
+	--jt-heading: #ffffff;
+	--jt-text: #dfe7e3;
 }
 
 /* Light code blocks sit on #f2f8f5, which is close to white, so the 1px edge is
