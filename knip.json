@@ -3,14 +3,16 @@
   "ignoreWorkspaces": ["apps/demo"],
   "workspaces": {
     "packages/supabase-common": {
-      "entry": ["src/index.{ts,tsx}", "src/client.ts"],
+      "entry": ["src/index.{ts,tsx}"],
       "project": ["src/**/*.{ts,tsx}"]
     },
     "apps/docs": {
+      "entry": ["sidebars.ts"],
       "ignoreDependencies": [
         "@easyops-cn/docusaurus-search-local",
-        "@easyops-cn/docusaurus-plugin-docusaurus-search-local",
-        "@rtorcato/docusaurus-plugin-shared-docs"
+        "docusaurus-plugin-typedoc",
+        "typedoc",
+        "typedoc-plugin-markdown"
       ]
     }
   }
