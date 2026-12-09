@@ -20,7 +20,11 @@
     "ssr",
     "typescript",
     "esm",
-    "tree-shakeable"
+    "tree-shakeable",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "agent-skills"
   ],
   "scripts": {
     "typecheck": "tsc --noEmit",
