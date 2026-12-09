@@ -21,7 +21,11 @@
     "ssr",
     "app-router",
     "middleware",
-    "typescript"
+    "typescript",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "agent-skills"
   ],
   "scripts": {
     "typecheck": "tsc --noEmit",
