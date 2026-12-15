@@ -1,5 +1,13 @@
 # @rtorcato/supabase-next
 
+## 0.1.8
+
+### Patch Changes
+
+- 0b86d1b: Add `claude-code`, `claude-code-plugin`, `claude-skills` and `agent-skills` npm keywords so the packages show up in agent-skill searches.
+- Updated dependencies [0b86d1b]
+  - @rtorcato/supabase-common@1.9.2
+
 ## 0.1.7
 
 ### Patch Changes
