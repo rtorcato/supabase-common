@@ -55,13 +55,13 @@
     }
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
-    "@rtorcato/repo-tooling": "^6.4.0",
+    "@biomejs/biome": "^2.6.11",
+    "@rtorcato/repo-tooling": "^6.7.2",
     "@size-limit/preset-small-lib": "^14.3.0",
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.120.0",
     "@total-typescript/ts-reset": "^0.6.1",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "publint": "^0.3.25",
     "size-limit": "^14.3.0",
     "tsup": "^9.0.0",
