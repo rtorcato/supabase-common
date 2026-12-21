@@ -1,5 +1,11 @@
 ## [1.2.1](https://github.com/rtorcato/supabase-common/compare/v1.2.0...v1.2.1) (2026-07-10)
 
+## 1.9.2
+
+### Patch Changes
+
+- 0b86d1b: Add `claude-code`, `claude-code-plugin`, `claude-skills` and `agent-skills` npm keywords so the packages show up in agent-skill searches.
+
 ## 1.9.1
 
 ### Patch Changes
