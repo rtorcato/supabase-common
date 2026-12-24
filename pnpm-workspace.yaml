@@ -31,3 +31,6 @@ overrides:
 
 patchedDependencies:
   domutils@4.1.2: patches/domutils@4.1.2.patch
+  # minimatch 11 made `matchOne` private, which typedoc still calls; the patch
+  # uses the public partial match instead. Drop it once typedoc takes minimatch 11.
+  typedoc@^0.28.20: patches/typedoc@0.28.20.patch
