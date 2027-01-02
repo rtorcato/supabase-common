@@ -25,15 +25,15 @@
   "devDependencies": {
     "@docusaurus/module-type-aliases": "^3.10.2",
     "@docusaurus/plugin-content-docs": "^3.10.2",
-    "@playwright/test": "^1.65.2",
+    "@playwright/test": "^1.66.1",
     "@docusaurus/tsconfig": "^3.10.2",
     "@docusaurus/types": "^3.10.2",
-    "@rtorcato/shared-docs": "^1.21.0",
-    "@types/node": "^26.6.11",
+    "@rtorcato/shared-docs": "^1.23.1",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "docusaurus-plugin-typedoc": "^1.4.3",
     "typedoc": "^0.28.20",
-    "typedoc-plugin-markdown": "^4.14.1",
+    "typedoc-plugin-markdown": "^4.14.2",
     "typescript": "^5.6.3"
   },
   "browserslist": {
